@@ -20,7 +20,8 @@ The next row allows to open two different pies to run some applications.
 
 ![Keyboard 1](https://github.com/gabdub/gpie-remote/blob/master/screenshots/keyboard_tab1.png)
 
-Some buttons have special functions for the web browser and also to run some commands (like "top") and show the text response. 
+Some buttons have special functions for the web browser and also to run some commands (like "top") and show the text response.
+The text typed in the text field is re-typed in the computer when the "go" button (in the phone) is pressed.
 
 ![Keyboard 2](https://github.com/gabdub/gpie-remote/blob/master/screenshots/keyboard_tab2.png)
 
