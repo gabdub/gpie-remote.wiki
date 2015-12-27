@@ -27,10 +27,11 @@ The text typed in the text field is re-typed in the computer when the "go" butto
 
 #Mouse tab info
 The mouse can be moved relative to the current position or absolute to the screen. Currently there is no drag support because of the limitations in cellphone browsers.
+To use the zoom in/out functions you must configure it in **ccsm** as shown in the picture.
 
 ![Mouse 1](https://github.com/gabdub/gpie-remote/blob/master/screenshots/mouse_tab1.png)
 
 #Script call sequence
-This graph briefly shows the call sequence when a button is pressed.
+This picture briefly shows the call sequence when a button is pressed.
 
 ![Script flow](https://github.com/gabdub/gpie-remote/blob/master/screenshots/script_flow.png)
