@@ -34,6 +34,10 @@ To use the zoom in/out functions you must configure it in **ccsm** as shown in t
 
 ![Mouse 1](https://github.com/gabdub/gpie-remote/blob/master/screenshots/mouse_tab1.png)
 
+#Media tab info
+Open Clementine music player and send some multimedia keys.
+See available media keys at: http://wiki.linuxquestions.org/wiki/XF86_keyboard_symbols
+
 #Script call sequence
 This picture briefly shows the call sequence when a button is pressed.
 
