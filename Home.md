@@ -6,7 +6,7 @@ To use, just open a web browser in your phone or tablet and type de IP address o
 
 #Tabs
 ###keyboard tab
-
+![Keyboard tab](https://github.com/gabdub/gpie-remote/blob/master/screenshots/keyboard_tab.png)
 
 ###mouse tab
 ![mouse tab](https://github.com/gabdub/gpie-remote/blob/master/screenshots/mouse_tab.png)
@@ -15,7 +15,7 @@ To use, just open a web browser in your phone or tablet and type de IP address o
 ![Media tab](https://github.com/gabdub/gpie-remote/blob/master/screenshots/media_tab.png)
 
 ###close tab
-
+![Close tab](https://github.com/gabdub/gpie-remote/blob/master/screenshots/close_tab.png)
 
 #Keyboard tab info
 The row under the tab selector allows to run or activate: Thunderbird, Firefox, Google-Chrome and open a pie with the running applications.
